@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · INMET precipitation forecast",
+  "hosts": [
+    "apiclima.inmet.gov.br",
+    "clima.inmet.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_inmet_precipitation_forecast",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [],
+        "assets": [
+          "maps/INMET/**/*"
+        ]
+      },
+      "required": []
+    }
+  ]
+}
